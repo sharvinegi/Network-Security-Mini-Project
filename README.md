@@ -9,7 +9,7 @@
 | **Course**     | B.Tech CSE (AI-ML) |
 | **Semester**   | 8th Semester       |
 | **Batch**      | 2026               |
-| **University** | Rungta University  |
+| **University** | Graphic Era University  |
 
 ---
 
